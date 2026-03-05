@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý khách hàng</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<h1 class="page-title">Hệ Thống Quản Lý Khách Hàng Bất Động Sản</h1>
+
+<div class="dashboard">
+
+    <div class="card list-section">
+        <h3>Danh sách Khách Hàng</h3>
+        <table id="customerTable">
+            <thead>
+            <tr>
+                <th>Mã KH</th>
+                <th>Tên Khách Hàng</th>
+                <th>Số Điện Thoại</th>
+                <th>Địa Chỉ</th>
+                <th>Email</th>
+            </tr>
+            </thead>
+            <tbody id="list">
+            </tbody>
+        </table>
+    </div>
+
+    <div class="card">
+        <h3>Thông tin Khách Hàng</h3>
+
+        <div class="form-group">
+            <label for="ID">Mã Khách Hàng</label>
+            <input type="text" id="ID" placeholder="VD: KH001">
+        </div>
+
+        <div class="form-group">
+            <label for="name">Tên Khách Hàng</label>
+            <input type="text" id="name" placeholder="VD: Nguyễn Văn A">
+        </div>
+
+        <div class="form-group">
+            <label for="number">Số điện thoại</label>
+            <input type="text" id="number" placeholder="VD: 0901234567">
+        </div>
+
+        <div class="form-group">
+            <label for="address">Địa chỉ</label>
+            <input type="text" id="address" placeholder="VD: Hà Nội">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="VD: khachhang@gmail.com">
+        </div>
+
+        <button class="btn btn-add" id="addBtn" onclick="AddNew()">Thêm mới khách hàng</button>
+    </div>
+
+</div>
+<script src="Client.js"></script>
+<script src="cau4.js"></script>
+</body>
+</html>
+
